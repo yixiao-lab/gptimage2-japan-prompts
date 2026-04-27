@@ -1,0 +1,346 @@
+{
+  "site": "https://gptimage2.jp",
+  "count": 12,
+  "prompts": [
+    {
+      "id": "anime-icon",
+      "title": "やさしい雰囲気のアニメ風アイコン",
+      "description": "SNSプロフィールやアバターに使いやすい、かわいい日系アニメ風アイコンを作成します。",
+      "category": "character",
+      "style": "anime",
+      "aspectRatio": "1:1",
+      "priority": "P0",
+      "tags": [
+        "アニメ",
+        "アイコン",
+        "SNS"
+      ],
+      "useCases": [
+        "Xプロフィール",
+        "Instagramアイコン",
+        "配信用アバター"
+      ],
+      "fields": [
+        "人物",
+        "瞳の色",
+        "髪型",
+        "服装",
+        "背景色"
+      ],
+      "prompt": "かわいいアニメ風の女の子アイコン。胸から上の構図。大きな紫色の瞳、やわらかい笑顔、ほんのり赤いほっぺ。つやのあるダークブラウンのロングヘア、前髪あり。髪には桜モチーフのヘアピンとピンクのリボン飾り。ネイビーの制服ジャケット、白いシャツ、ピンクの大きなリボン。背景は淡いピンクの円形フレーム、白いハートや小さなキラキラ装飾。全体は清潔感があり、やさしく、上品で、SNSプロフィールに使いやすい高品質イラスト。",
+      "templatePage": "https://gptimage2.jp/templates/anime-icon",
+      "file": "prompts/anime-icon.md"
+    },
+    {
+      "id": "kawaii-mascot",
+      "title": "ふわふわ系ゆるキャラマスコット",
+      "description": "ブランドやサービス向けの、親しみやすいゆるキャラ風マスコットを作成します。",
+      "category": "mascot",
+      "style": "kawaii",
+      "aspectRatio": "1:1",
+      "priority": "P0",
+      "tags": [
+        "マスコット",
+        "かわいい",
+        "ブランド"
+      ],
+      "useCases": [
+        "アプリキャラクター",
+        "ブランド素材",
+        "キャンペーン画像"
+      ],
+      "fields": [
+        "モチーフ",
+        "形",
+        "表情",
+        "頭の装飾",
+        "背景色"
+      ],
+      "prompt": "とてもかわいい、ふわふわしたマスコットキャラクター。白くて丸い雲のような体、小さな手足、つぶらな瞳、にこにこ笑顔、ピンクのほっぺ。頭の上に小さな双葉の芽が生えている。全体はシンプルで、親しみやすく、やわらかいパステル調。背景は明るい白またはごく薄いグレーで、余白をしっかり残す。ミニマルで清潔感があり、ブランドマスコットやアプリアイコンに使いやすい高品質イラスト。",
+      "templatePage": "https://gptimage2.jp/templates/kawaii-mascot",
+      "file": "prompts/kawaii-mascot.md"
+    },
+    {
+      "id": "vtuber-avatar",
+      "title": "近未来VTuber風アバター",
+      "description": "配信やキャラクターブランディングに使える、華やかなVTuber風アバターを作成します。",
+      "category": "character",
+      "style": "futuristic",
+      "aspectRatio": "3:4",
+      "priority": "P0",
+      "tags": [
+        "VTuber",
+        "配信",
+        "キャラクター"
+      ],
+      "useCases": [
+        "配信プロフィール",
+        "YouTubeチャンネル",
+        "キャラ設定案"
+      ],
+      "fields": [
+        "人物",
+        "構図",
+        "表情",
+        "髪型",
+        "衣装"
+      ],
+      "prompt": "高品質なVTuber風の女の子キャラクター。上半身中心の構図。明るく元気な笑顔で、こちらに向かって手を振っている。大きな紫系の瞳、ほんのり赤いほっぺ。長くてふんわりしたラベンダー色の髪、ツインお団子アレンジ、編み込みヘア。猫耳デザインのヘッドセットとマイクを装着。衣装は白、紫、青を基調にした近未来ストリート系ファッション。背景は淡いパープルとブルーの幾何学模様、サイバー感のある装飾、ポップで配信向けの雰囲気。VTuberや配信用アバターに適した高精細アニメイラスト。",
+      "templatePage": "https://gptimage2.jp/templates/vtuber-avatar",
+      "file": "prompts/vtuber-avatar.md"
+    },
+    {
+      "id": "line-sticker",
+      "title": "LINE風スタンプセット",
+      "description": "同じキャラクターで、感情表現が異なるかわいいスタンプをまとめて作成します。",
+      "category": "sticker",
+      "style": "kawaii",
+      "aspectRatio": "1:1",
+      "priority": "P0",
+      "tags": [
+        "LINE",
+        "スタンプ",
+        "ちびキャラ"
+      ],
+      "useCases": [
+        "LINE風イラスト",
+        "SNSリアクション",
+        "キャラ展開"
+      ],
+      "fields": [
+        "キャラクター設定",
+        "スタンプ数",
+        "外見特徴",
+        "服装",
+        "テキスト"
+      ],
+      "prompt": "LINEスタンプ風のかわいいちびキャライラストセット。同じ女の子キャラクターを使い、複数の感情表現を1枚にまとめる。キャラクターは短い茶色のボブヘア、丸い大きな瞳、やわらかいほっぺ、かわいい髪飾り、パステルカラーの服。表情は「OK」「ごめん」「えっ!?」「了解」「おつかれ」「ぷんぷん」「やったー」「ありがとう」。それぞれの表情に合わせてポーズを変える。スタンプは白フチ付きの切り抜き風デザイン。文字は大きく、カラフルで、読みやすい日本語。全体は明るく、親しみやすく、LINEスタンプとして使いやすい高品質ちびキャライラスト。",
+      "templatePage": "https://gptimage2.jp/templates/line-sticker",
+      "file": "prompts/line-sticker.md"
+    },
+    {
+      "id": "instagram-post",
+      "title": "Instagram投稿画像",
+      "description": "InstagramやX向けの投稿画像を日本語テンプレートから作成します。",
+      "category": "sns",
+      "style": "minimal",
+      "aspectRatio": "1:1",
+      "priority": "P0",
+      "tags": [
+        "Instagram",
+        "X投稿",
+        "SNS"
+      ],
+      "useCases": [
+        "キャンペーン投稿",
+        "告知画像",
+        "noteアイキャッチ"
+      ],
+      "fields": [
+        "テーマ",
+        "配色",
+        "雰囲気",
+        "入れたい文字"
+      ],
+      "prompt": "春の新生活をテーマにした、おしゃれなInstagram投稿画像。淡いピンクと白を基調に、やさしく清潔感のある雰囲気。中央に読みやすい日本語タイトル用の余白を作り、背景には小さな花びらと柔らかい光を入れる。SNSで目を引くが派手すぎない、上品なデザイン。",
+      "templatePage": "https://gptimage2.jp/templates/instagram-post",
+      "file": "prompts/instagram-post.md"
+    },
+    {
+      "id": "youtube-thumbnail",
+      "title": "YouTubeサムネイル",
+      "description": "大きな文字と強い視認性のあるYouTube向けサムネイルを作ります。",
+      "category": "youtube",
+      "style": "cinematic",
+      "aspectRatio": "16:9",
+      "priority": "P1",
+      "tags": [
+        "YouTube",
+        "サムネイル",
+        "16:9"
+      ],
+      "useCases": [
+        "解説動画",
+        "商品レビュー",
+        "配信告知"
+      ],
+      "fields": [
+        "動画テーマ",
+        "強調したい文字",
+        "人物有無",
+        "背景"
+      ],
+      "prompt": "YouTubeサムネイル用の16:9画像。AI画像生成のコツをテーマに、大きく読みやすい日本語タイトルを配置できる余白を作る。明るい背景、はっきりしたコントラスト、クリックしたくなる構図。派手すぎず信頼感のあるデザイン。",
+      "templatePage": "https://gptimage2.jp/templates/youtube-thumbnail",
+      "file": "prompts/youtube-thumbnail.md"
+    },
+    {
+      "id": "product-image",
+      "title": "商品画像生成",
+      "description": "EC商品・広告バナー・販促画像に使いやすい商品画像を作ります。",
+      "category": "ecommerce",
+      "style": "minimal",
+      "aspectRatio": "1:1",
+      "priority": "P0",
+      "tags": [
+        "商用向け",
+        "EC",
+        "商品写真"
+      ],
+      "useCases": [
+        "EC商品画像",
+        "広告素材",
+        "LPファーストビュー"
+      ],
+      "fields": [
+        "商品名",
+        "背景",
+        "質感",
+        "ブランドトーン"
+      ],
+      "prompt": "ナチュラル系美容液の商品写真。明るい自然光、白とベージュの背景、清潔感、透明感、高級感のあるEC向け商品画像。商品の周囲に余白を残し、広告バナーや商品ページに使いやすい構図。商用利用向けの上品で信頼感のあるビジュアル。",
+      "templatePage": "https://gptimage2.jp/templates/product-image",
+      "file": "prompts/product-image.md"
+    },
+    {
+      "id": "mercari-photo",
+      "title": "メルカリ商品写真加工",
+      "description": "フリマ出品で商品が見やすくなる自然な商品写真に整えます。",
+      "category": "ecommerce",
+      "style": "photo",
+      "aspectRatio": "4:3",
+      "priority": "P1",
+      "tags": [
+        "メルカリ",
+        "商品写真",
+        "4:3"
+      ],
+      "useCases": [
+        "出品写真",
+        "中古品販売",
+        "商品説明画像"
+      ],
+      "fields": [
+        "商品カテゴリ",
+        "背景",
+        "明るさ",
+        "清潔感"
+      ],
+      "prompt": "メルカリ出品用の商品写真。白い背景、自然な明るさ、商品が中央に見やすく配置された4:3構図。過度な加工感を避け、清潔感と信頼感がある写真風ビジュアル。",
+      "templatePage": "https://gptimage2.jp/templates/mercari-photo",
+      "file": "prompts/mercari-photo.md"
+    },
+    {
+      "id": "sale-banner",
+      "title": "セールバナー",
+      "description": "キャンペーンや割引告知に使える横長バナーを作成します。",
+      "category": "ads",
+      "style": "photo",
+      "aspectRatio": "16:9",
+      "priority": "P1",
+      "tags": [
+        "広告",
+        "セール",
+        "バナー"
+      ],
+      "useCases": [
+        "ECセール",
+        "SNS広告",
+        "LP告知"
+      ],
+      "fields": [
+        "割引内容",
+        "商品カテゴリ",
+        "配色",
+        "CTA"
+      ],
+      "prompt": "春のセール告知用バナー。16:9横長構図、明るく清潔感のある背景、商品写真を置きやすい余白、大きな日本語見出し用スペース。EC広告に使いやすい上品なデザイン。",
+      "templatePage": "https://gptimage2.jp/templates/sale-banner",
+      "file": "prompts/sale-banner.md"
+    },
+    {
+      "id": "cafe-menu-poster",
+      "title": "カフェメニューポスター",
+      "description": "カフェや飲食店のメニュー・季節告知ポスターを作ります。",
+      "category": "poster",
+      "style": "japanese",
+      "aspectRatio": "3:4",
+      "priority": "P1",
+      "tags": [
+        "カフェ",
+        "ポスター",
+        "メニュー"
+      ],
+      "useCases": [
+        "店頭ポスター",
+        "季節メニュー",
+        "SNS告知"
+      ],
+      "fields": [
+        "メニュー名",
+        "季節",
+        "雰囲気",
+        "価格表示"
+      ],
+      "prompt": "カフェの春限定メニューポスター。3:4縦長構図、抹茶ラテと桜スイーツを中心に、やわらかい自然光、ナチュラルな木目背景、読みやすい日本語メニュー文字を入れられる余白。温かく落ち着いた雰囲気。",
+      "templatePage": "https://gptimage2.jp/templates/cafe-menu-poster",
+      "file": "prompts/cafe-menu-poster.md"
+    },
+    {
+      "id": "cosme-product",
+      "title": "コスメ商品画像",
+      "description": "美容・コスメ商品の透明感ある商品ビジュアルを作成します。",
+      "category": "ecommerce",
+      "style": "luxury",
+      "aspectRatio": "1:1",
+      "priority": "P0",
+      "tags": [
+        "コスメ",
+        "美容",
+        "EC"
+      ],
+      "useCases": [
+        "商品ページ",
+        "Instagram広告",
+        "LP素材"
+      ],
+      "fields": [
+        "商品タイプ",
+        "質感",
+        "背景色",
+        "ターゲット"
+      ],
+      "prompt": "透明感のあるコスメ商品画像。美容液ボトルを中心に、淡いベージュと白の背景、自然光、みずみずしい質感、清潔感、高級感。Instagram広告やEC商品ページに使いやすい1:1構図。",
+      "templatePage": "https://gptimage2.jp/templates/cosme-product",
+      "file": "prompts/cosme-product.md"
+    },
+    {
+      "id": "japanese-visual",
+      "title": "桜・抹茶・和風ビジュアル",
+      "description": "桜、抹茶、和紙など日本らしい素材感のビジュアルを作ります。",
+      "category": "sns",
+      "style": "japanese",
+      "aspectRatio": "1:1",
+      "priority": "P1",
+      "tags": [
+        "和風",
+        "桜",
+        "抹茶"
+      ],
+      "useCases": [
+        "季節投稿",
+        "観光素材",
+        "和風ブランド"
+      ],
+      "fields": [
+        "季節",
+        "モチーフ",
+        "配色",
+        "用途"
+      ],
+      "prompt": "桜と抹茶をテーマにした和風ビジュアル。淡いピンク、抹茶グリーン、和紙の質感、やわらかい自然光。日本らしい上品さと現代的なデザイン性を両立したSNS投稿向け画像。",
+      "templatePage": "https://gptimage2.jp/templates/japanese-visual",
+      "file": "prompts/japanese-visual.md"
+    }
+  ]
+}
